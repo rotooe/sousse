@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-ivory: #F7F4EE;
+  --color-limestone: #EBE5D9;
+  --color-mediterranean: #071A2B;
+  --color-abyss: #0B253C;
+  --color-turquoise: #0D7377;
+  --color-turquoise-bright: #14919B;
+  --color-gold: #C89B3C;
+  --color-gold-light: #DFBA68;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F4EE;
+    color: #141E28;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Editorial custom cursor only on fine-pointer non-reduced-motion devices */
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .has-custom-cursor,
+  .has-custom-cursor a,
+  .has-custom-cursor button {
+    cursor: none;
+  }
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle archival film grain overlay for editorial atmosphere */
+.editorial-grain {
+  background-image: radial-gradient(rgba(7, 26, 43, 0.06) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Hide scrollbars inside horizontal gallery viewport */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
