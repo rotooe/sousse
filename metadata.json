@@ -1,0 +1,6 @@
+{
+  "name": "SOUSSE — The Pearl of the Sahel",
+  "description": "Where History Meets the Mediterranean. Discover the beaches, ancient landmarks, and coastal charm of Sousse, Tunisia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
